@@ -1,0 +1,5 @@
+data/roller_states_limpio.csv
+data/rollers.sqlite3
+.ipynb_checkpoints/
+__pycache__/
+.venv/
